@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-15T22:01+01:00",
+ "bijgewerkt": "2026-11-16T02:59+01:00",
  "ploegen": {
   "heren": {
    "naam": "Heren A",
@@ -7,14 +7,14 @@
    "ons": "Golazo Haasrode Leuven A",
    "wedstrijden": [
     [
-     "LIGH-30",
-     "15/11/2026",
-     "18:00",
+     "LIGH-32",
+     "22/11/2026",
+     "14:00",
+     "Waremme Volley A",
      "Golazo Haasrode Leuven A",
-     "VC Greenyard Maaseik A",
-     "Leuven, Sportoase Philipssite",
-     "3 - 1",
-     "22/25, 25/23, 25/22, 26/24"
+     "Waremme, Province Ballons Arena",
+     null,
+     null
     ],
     [
      "LIGH-04",
@@ -67,14 +67,14 @@
      "15/25, 18/25, 23/25"
     ],
     [
-     "LIGH-32",
-     "22/11/2026",
-     "14:00",
-     "Waremme Volley A",
+     "LIGH-30",
+     "15/11/2026",
+     "18:00",
      "Golazo Haasrode Leuven A",
-     "Waremme, Province Ballons Arena",
-     null,
-     null
+     "VC Greenyard Maaseik A",
+     "Leuven, Sportoase Philipssite",
+     "3 - 1",
+     "22/25, 25/23, 25/22, 26/24"
     ],
     [
      "LIGH-41",
@@ -214,14 +214,14 @@
    "ons": "Golazo Haasrode Leuven A",
    "wedstrijden": [
     [
-     "NAT1D-0053",
-     "14/11/2026",
+     "NAT1D-0113",
+     "21/11/2026",
      "20:30",
+     "VBC Zandhoven A",
      "Golazo Haasrode Leuven A",
-     "Limal Ottignies Smashing A",
-     "Haasrode, Sportcomplex",
-     "1 - 3",
-     "25/19, 20/25, 24/26, 22/25"
+     "Zandhoven, Sporthal Het Veld",
+     null,
+     null
     ],
     [
      "NAT1D-0004",
@@ -284,14 +284,14 @@
      "21/25, 25/23, 22/25, 27/29"
     ],
     [
-     "NAT1D-0113",
-     "21/11/2026",
+     "NAT1D-0053",
+     "14/11/2026",
      "20:30",
-     "VBC Zandhoven A",
      "Golazo Haasrode Leuven A",
-     "Zandhoven, Sporthal Het Veld",
-     null,
-     null
+     "Limal Ottignies Smashing A",
+     "Haasrode, Sportcomplex",
+     "1 - 3",
+     "25/19, 20/25, 24/26, 22/25"
     ],
     [
      "NAT1D-0057",
