@@ -1,5 +1,5 @@
 {
- "bijgewerkt": "2026-11-22T17:14+01:00",
+ "bijgewerkt": "2026-11-23T03:42+01:00",
  "ploegen": {
   "heren": {
    "naam": "Heren A",
@@ -7,14 +7,24 @@
    "ons": "Golazo Haasrode Leuven A",
    "wedstrijden": [
     [
-     "LIGH-32",
-     "22/11/2026",
-     "14:00",
-     "Waremme Volley A",
+     "LIGH-41",
+     "25/11/2026",
+     "20:00",
+     "Knack Roeselare A",
      "Golazo Haasrode Leuven A",
-     "Waremme, Province Ballons Arena",
-     "1 - 3",
-     "25/18, 19/25, 22/25, 21/25"
+     "Roeselare, REO Arena",
+     null,
+     null
+    ],
+    [
+     "LIGH-36",
+     "29/11/2026",
+     "18:00",
+     "Golazo Haasrode Leuven A",
+     "Lindemans Aalst A",
+     "Leuven, Sportoase Philipssite",
+     null,
+     null
     ],
     [
      "LIGH-04",
@@ -77,24 +87,14 @@
      "22/25, 25/23, 25/22, 26/24"
     ],
     [
-     "LIGH-41",
-     "25/11/2026",
-     "20:00",
-     "Knack Roeselare A",
+     "LIGH-32",
+     "22/11/2026",
+     "14:00",
+     "Waremme Volley A",
      "Golazo Haasrode Leuven A",
-     "Roeselare, REO Arena",
-     null,
-     null
-    ],
-    [
-     "LIGH-36",
-     "29/11/2026",
-     "18:00",
-     "Golazo Haasrode Leuven A",
-     "Lindemans Aalst A",
-     "Leuven, Sportoase Philipssite",
-     null,
-     null
+     "Waremme, Province Ballons Arena",
+     "1 - 3",
+     "25/18, 19/25, 22/25, 21/25"
     ],
     [
      "LIGH-50",
@@ -214,14 +214,14 @@
    "ons": "Golazo Haasrode Leuven A",
    "wedstrijden": [
     [
-     "NAT1D-0113",
-     "21/11/2026",
-     "20:30",
-     "VBC Zandhoven A",
+     "NAT1D-0057",
+     "28/11/2026",
+     "17:30",
+     "Koninklijke Msiks Blaasveld VC A",
      "Golazo Haasrode Leuven A",
-     "Zandhoven, Sporthal Het Veld",
-     "1 - 3",
-     "15/25, 12/25, 25/17, 13/25"
+     "Tisselt, Sporthal Ter Molen",
+     null,
+     null
     ],
     [
      "NAT1D-0004",
@@ -294,14 +294,14 @@
      "25/19, 20/25, 24/26, 22/25"
     ],
     [
-     "NAT1D-0057",
-     "28/11/2026",
-     "17:30",
-     "Koninklijke Msiks Blaasveld VC A",
+     "NAT1D-0113",
+     "21/11/2026",
+     "20:30",
+     "VBC Zandhoven A",
      "Golazo Haasrode Leuven A",
-     "Tisselt, Sporthal Ter Molen",
-     null,
-     null
+     "Zandhoven, Sporthal Het Veld",
+     "1 - 3",
+     "15/25, 12/25, 25/17, 13/25"
     ],
     [
      "NAT1D-0063",
