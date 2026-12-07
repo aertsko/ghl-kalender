@@ -1,11 +1,21 @@
 {
- "bijgewerkt": "2026-12-06T04:13+01:00",
+ "bijgewerkt": "2026-12-07T04:25+01:00",
  "ploegen": {
   "heren": {
    "naam": "Heren A",
    "competitie": "Lotto Volley League",
    "ons": "Golazo Haasrode Leuven A",
    "wedstrijden": [
+    [
+     "LIGH-50",
+     "13/12/2026",
+     "18:00",
+     "Golazo Haasrode Leuven A",
+     "Caruur Volley Gent A",
+     "Leuven, Sportoase Philipssite",
+     null,
+     null
+    ],
     [
      "LIGH-04",
      "18/10/2026",
@@ -95,16 +105,6 @@
      "Leuven, Sportoase Philipssite",
      "3 - 0",
      "25/15, 25/18, 25/12"
-    ],
-    [
-     "LIGH-50",
-     "13/12/2026",
-     "18:00",
-     "Golazo Haasrode Leuven A",
-     "Caruur Volley Gent A",
-     "Leuven, Sportoase Philipssite",
-     null,
-     null
     ],
     [
      "LIGH-52",
@@ -214,14 +214,14 @@
    "ons": "Golazo Haasrode Leuven A",
    "wedstrijden": [
     [
-     "NAT1D-0063",
-     "05/12/2026",
+     "NAT1D-0103",
+     "12/12/2026",
      "20:30",
      "Golazo Haasrode Leuven A",
-     "Darta Bevo Roeselare B",
+     "Grinta Valentino Lint A",
      "Haasrode, Sportcomplex",
-     "0 - 3",
-     "23/25, 15/25, 22/25"
+     null,
+     null
     ],
     [
      "NAT1D-0004",
@@ -314,14 +314,14 @@
      "12/25, 22/25, 25/20, 15/25"
     ],
     [
-     "NAT1D-0103",
-     "12/12/2026",
+     "NAT1D-0063",
+     "05/12/2026",
      "20:30",
      "Golazo Haasrode Leuven A",
-     "Grinta Valentino Lint A",
+     "Darta Bevo Roeselare B",
      "Haasrode, Sportcomplex",
-     null,
-     null
+     "0 - 3",
+     "23/25, 15/25, 22/25"
     ],
     [
      "NAT1D-0023",
